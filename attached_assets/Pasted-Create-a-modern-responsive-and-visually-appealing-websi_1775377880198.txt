@@ -1,0 +1,78 @@
+Create a modern, responsive, and visually appealing website for a dental clinic.
+
+Business Name: Dental Care Centre  
+Category: Dentist Clinic  
+Address: P-2, Veer Hakikat Rai Marg, near Gandhi Park Rd, near Durga Mandir Gali, Rudrapur, Uttarakhand 263153  
+Phone: +91 8272070801  
+Google Maps Link: https://maps.app.goo.gl/yvpaXAkCGvwftfmLA  
+
+Design Requirements:
+- Clean, professional, and medical-themed design (use white, blue, and soft green tones)
+- Fully responsive (mobile + tablet + desktop)
+- Smooth scrolling and subtle animations
+- Use modern fonts and clear readability
+
+Pages/Sections to Include:
+
+1. Hero Section:
+- Clinic name with tagline: "Your Smile, Our Priority"
+- Call-to-action buttons: "Book Appointment" and "Call Now"
+- Background image of a happy patient or dental clinic
+
+2. About Us:
+- Short introduction about the clinic
+- Focus on trust, hygiene, modern equipment, and patient care
+
+3. Services Section:
+- Teeth Cleaning
+- Root Canal Treatment
+- Dental Implants
+- Braces & Aligners
+- Teeth Whitening
+- General Dentistry
+- Each service should have icons and short descriptions
+
+4. Why Choose Us:
+- Experienced Dentist
+- Advanced Technology
+- Affordable Pricing
+- Friendly Environment
+- Emergency Care
+
+5. Appointment Booking Section:
+- Simple form (Name, Phone, Date, Message)
+- Call-to-action button
+
+6. Testimonials:
+- 3–4 sample patient reviews (positive and realistic)
+
+7. Contact Section:
+- Address
+- Click-to-call phone number
+- Embedded Google Map
+- Working hours
+
+8. Footer:
+- Quick links
+- Contact info
+- Social media icons
+
+Features:
+- Sticky navigation bar
+- WhatsApp chat button (floating)
+- Fast loading and SEO-friendly structure
+- Clean UI/UX
+
+Tech Stack:
+- Use HTML, CSS, and JavaScript (or React if preferred)
+- Use Tailwind CSS for styling
+- Keep code clean, well-structured, and commented
+
+Extra:
+- Add subtle hover effects
+- Use icons (like Font Awesome or Lucide)
+- Optimize for local SEO (Rudrapur dentist keywords)
+
+Output:
+- Provide complete working code (all files)
+- Ensure it's ready to deploy
